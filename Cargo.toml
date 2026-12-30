@@ -17,7 +17,7 @@ exclude = [".github/", "docs/"]
 
 [dev-dependencies]
 chrono = { version = "0.4", default-features = false, features = ["std"] }
-jiff = { version = "0.2", default-features = false, features = ["std"] }
+jiff = { version = "1.1", default-features = false, features = ["std"] }
 proptest = "1"
 
 [lints.rust]
