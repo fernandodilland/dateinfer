@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: dateinfer
+abstract: "Finds the format of a column of dates from all its values, and says when there is more than one"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/dateinfer
+license: MIT
+version: 1.0.0
+date-released: "2026-12-29"

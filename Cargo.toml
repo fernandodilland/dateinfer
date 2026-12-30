@@ -1,0 +1,28 @@
+[package]
+name = "dateinfer"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Finds the format of a column of dates from all its values, and says when there is more than one"
+authors = ["Fernando Dilland"]
+license = "MIT"
+repository = "https://github.com/fernandodilland/dateinfer"
+documentation = "https://docs.rs/dateinfer"
+readme = "README.md"
+keywords = ["date", "format", "infer", "csv", "strptime"]
+categories = ["date-and-time", "parsing"]
+exclude = [".github/", "docs/"]
+
+[dependencies]
+
+[dev-dependencies]
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+jiff = { version = "0.2", default-features = false, features = ["std"] }
+proptest = "1"
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
